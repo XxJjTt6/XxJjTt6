@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-29T13:28:09.352Z",
+    "generatedAt": "2026-11-29T13:47:13.229Z",
     "version": "4.23.1",
     "source": "https://tokscale.ai/u/XxJjTt6",
     "dateRange": {
@@ -13,12 +13,12 @@
     "displayName": "Saber",
     "rank": 850,
     "rankText": "#850",
-    "updatedAt": "2026-11-29T13:28:09.352Z",
-    "submissionCount": 3656
+    "updatedAt": "2026-11-29T13:47:13.229Z",
+    "submissionCount": 3657
   },
   "summary": {
-    "totalTokens": 28587772742,
-    "totalCost": 25434.3209,
+    "totalTokens": 28605303603,
+    "totalCost": 25443.6282,
     "totalDays": 248,
     "activeDays": 248
   },
@@ -13260,64 +13260,19 @@
       "date": "2026-11-29",
       "timestampMs": null,
       "totals": {
-        "tokens": 312125465,
-        "cost": 194.995,
+        "tokens": 329656326,
+        "cost": 204.3023,
         "messages": 0
       },
       "intensity": 1,
       "tokenBreakdown": {
-        "input": 220231,
-        "output": 1832143,
-        "cacheRead": 302492853,
-        "cacheWrite": 7576902,
+        "input": 220327,
+        "output": 1881282,
+        "cacheRead": 319661818,
+        "cacheWrite": 7889563,
         "reasoning": 3336
       },
       "clients": [
-        {
-          "client": "claude",
-          "modelId": "",
-          "models": {
-            "claude-opus-5": {
-              "cost": 21.4805335,
-              "input": 94,
-              "output": 47058,
-              "tokens": 14057932,
-              "messages": 47,
-              "cacheRead": 12610967,
-              "reasoning": 0,
-              "cacheWrite": 1399813
-            },
-            "claude-opus-5-5": {
-              "cost": 66.56371180000006,
-              "input": 1052,
-              "output": 1206688,
-              "tokens": 96476994,
-              "messages": 495,
-              "cacheRead": 91785474,
-              "reasoning": 0,
-              "cacheWrite": 3483780
-            },
-            "claude-fable-5-2": {
-              "cost": 105.60891760000001,
-              "input": 856,
-              "output": 575688,
-              "tokens": 200677881,
-              "messages": 410,
-              "cacheRead": 197408028,
-              "reasoning": 0,
-              "cacheWrite": 2693309
-            }
-          },
-          "tokens": {
-            "input": 2002,
-            "output": 1829434,
-            "cacheRead": 301804469,
-            "cacheWrite": 7576902,
-            "reasoning": 0
-          },
-          "cost": 193.65316290000007,
-          "messages": 952
-        },
         {
           "client": "codex",
           "modelId": "",
@@ -13352,6 +13307,51 @@
           },
           "cost": 1.3417516,
           "messages": 15
+        },
+        {
+          "client": "claude",
+          "modelId": "",
+          "models": {
+            "claude-opus-5": {
+              "cost": 26.599760999999997,
+              "input": 132,
+              "output": 72743,
+              "tokens": 18115340,
+              "messages": 63,
+              "cacheRead": 16383592,
+              "reasoning": 0,
+              "cacheWrite": 1658873
+            },
+            "claude-opus-5-5": {
+              "cost": 67.38145280000006,
+              "input": 1072,
+              "output": 1212634,
+              "tokens": 99155481,
+              "messages": 504,
+              "cacheRead": 94436939,
+              "reasoning": 0,
+              "cacheWrite": 3504836
+            },
+            "claude-fable-5-2": {
+              "cost": 108.97923660000002,
+              "input": 894,
+              "output": 593196,
+              "tokens": 211472847,
+              "messages": 427,
+              "cacheRead": 208152903,
+              "reasoning": 0,
+              "cacheWrite": 2725854
+            }
+          },
+          "tokens": {
+            "input": 2098,
+            "output": 1878573,
+            "cacheRead": 318973434,
+            "cacheWrite": 7889563,
+            "reasoning": 0
+          },
+          "cost": 202.96045040000007,
+          "messages": 994
         }
       ]
     }
