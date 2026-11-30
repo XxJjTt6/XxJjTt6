@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:21:22.840Z",
+  "generatedAt": "2026-11-30T17:21:33.299Z",
   "tokscaleVersion": "4.23.1",
   "asOfDate": "2026-11-30",
   "firstActivityDate": "2026-01-07",
@@ -12540,14 +12540,14 @@
               "cacheWrite": 0
             },
             "gpt-6.2-astra": {
+              "tokens": 919247,
               "cost": 1.4109744000000002,
               "input": 110689,
               "output": 4591,
-              "tokens": 919247,
-              "messages": 15,
               "cacheRead": 803456,
+              "cacheWrite": 0,
               "reasoning": 511,
-              "cacheWrite": 0
+              "messages": 15
             }
           },
           "tokens": {
@@ -12719,16 +12719,6 @@
           "client": "codex",
           "modelId": "",
           "models": {
-            "gpt-6.1-sol": {
-              "cost": 0.0751952,
-              "input": 36397,
-              "output": 51,
-              "tokens": 40312,
-              "messages": 1,
-              "cacheRead": 3712,
-              "reasoning": 152,
-              "cacheWrite": 0
-            },
             "gpt-6.2-sol": {
               "cost": 0.5071891999999999,
               "input": 188221,
@@ -12739,15 +12729,25 @@
               "reasoning": 860,
               "cacheWrite": 0
             },
+            "gpt-6.1-sol": {
+              "tokens": 40312,
+              "cost": 0.0751952,
+              "input": 36397,
+              "output": 51,
+              "cacheRead": 3712,
+              "cacheWrite": 0,
+              "reasoning": 152,
+              "messages": 1
+            },
             "gpt-6.2-astra": {
+              "tokens": 429801183,
               "cost": 457.59149919999953,
               "input": 26620473,
               "output": 429589,
-              "tokens": 429801183,
-              "messages": 1735,
               "cacheRead": 402551296,
+              "cacheWrite": 0,
               "reasoning": 199825,
-              "cacheWrite": 0
+              "messages": 1735
             }
           },
           "tokens": {
