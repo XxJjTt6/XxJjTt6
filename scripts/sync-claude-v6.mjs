@@ -8,6 +8,7 @@ import { scanClaudeUsage } from "./scan-claude-usage-v1.mjs";
 import { readJson, acquireLock } from "./lib/claude-collector-v6.mjs";
 import { readLocalConfig, tokscaleScanEnv, writeJsonAtomic } from "./lib/claude-usage-v1.mjs";
 import { decideAdaptiveSync, readOwnerCommitDates } from "./lib/adaptive-profile-sync-v1.mjs";
+import { tokscaleHourlyPlan, submissionError } from "./lib/tokscale-hourly-clients-v1.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
@@ -42,23 +43,29 @@ try {
   if ((args.includes("--publish") && due) || args.includes("--force-publish")) {
     status.lastPublishCheckAt = new Date().toISOString();
     try {
-      // Preserve the pre-existing Codex/Claude Tokscale submission workflow. Its
-      // failure is independent of the Desktop numeric ledger and GitHub publication.
+      // Submit each supported family before GitHub publication. Tokscale requires all
+      // Antigravity sources together in an unfiltered full-history submission.
       if (process.env.CLAUDE_USAGE_SKIP_TOKSCALE !== "1") {
         const command = process.env.TOKSCALE_BINARY || "npx";
         const prefix = process.env.TOKSCALE_BINARY ? [] : ["-y", "tokscale@latest"];
-        let submit;
-        for (let attempt = 0; attempt < 2; attempt += 1) {
-          submit = spawnSync(command, [...prefix, "submit", "--client", "codex,claude"], { cwd: root, env, encoding: "utf8", timeout: 180000 });
-          if (submit.status === 0) break;
+        const submissions = {};
+        for (const step of tokscaleHourlyPlan()) {
+          let result;
+          for (let attempt = 0; attempt < 2; attempt += 1) {
+            result = spawnSync(command, [...prefix, ...step.args], { cwd: root, env, encoding: "utf8", timeout: 180000 });
+            if (result.status === 0) break;
+          }
+          submissions[step.name] = result.status === 0 ? { status: "ok", at: new Date().toISOString() }
+            : { status: "error", error: submissionError(result) };
+          console.log(`Tokscale ${step.name}: ${submissions[step.name].status}.`);
         }
-        status.tokscaleSubmit = submit.status === 0 ? "ok" : "error";
-        if (submit.status === 0) {
+        status.tokscaleSubmissions = submissions;
+        status.tokscaleSubmit = Object.values(submissions).every((entry) => entry.status === "ok") ? "ok" : "error";
+        if (status.tokscaleSubmit === "ok") {
           status.lastTokscaleSubmitAt = new Date().toISOString();
           delete status.tokscaleError;
         } else {
-          status.tokscaleError = submit.error?.code === "ETIMEDOUT" ? "TIMED_OUT"
-            : /not logged|unauthorized|log in|401/i.test((submit.stdout ?? "") + (submit.stderr ?? "")) ? "AUTH_REQUIRED" : "SUBMIT_FAILED";
+          status.tokscaleError = Object.values(submissions).find((entry) => entry.status === "error")?.error;
         }
       }
       const outbox = path.join(root, ".private", "github-outbox");
