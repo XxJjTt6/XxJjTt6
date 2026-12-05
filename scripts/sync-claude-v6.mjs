@@ -12,7 +12,7 @@ import { tokscaleHourlyPlan, submissionError } from "./lib/tokscale-hourly-clien
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const args = process.argv.slice(2);
-if (args.some((arg) => !["--publish", "--force-publish"].includes(arg))) throw new Error("Usage: sync-claude-v6.mjs [--publish] [--force-publish]");
+if (args.some((arg) => !["--publish", "--force-publish", "--force-submit"].includes(arg))) throw new Error("Usage: sync-claude-v6.mjs [--publish] [--force-publish] [--force-submit]");
 const config = await readLocalConfig(root);
 const env = { ...tokscaleScanEnv(config.roots, process.env), GIT_TERMINAL_PROMPT: "0", GIT_SSH_COMMAND: "ssh -o BatchMode=yes -o ConnectTimeout=15" };
 for (const key of ["GITHUB_TOKEN", "GH_TOKEN", "GITHUB_ENTERPRISE_TOKEN", "GH_ENTERPRISE_TOKEN"]) delete env[key];
@@ -40,7 +40,7 @@ try {
   const backups = (await fs.readdir(path.dirname(backup))).filter((s) => /^\d{4}-\d{2}-\d{2}\.json$/.test(s)).sort();
   for (const old of backups.slice(0, -14)) await fs.rm(path.join(path.dirname(backup), old));
   const due = !status.lastPublishCheckAt || Date.now() - new Date(status.lastPublishCheckAt).getTime() > 3600000;
-  if ((args.includes("--publish") && due) || args.includes("--force-publish")) {
+  if ((args.includes("--publish") && due) || args.includes("--force-publish") || args.includes("--force-submit")) {
     status.lastPublishCheckAt = new Date().toISOString();
     try {
       // Submit each supported family before GitHub publication. Tokscale requires all
