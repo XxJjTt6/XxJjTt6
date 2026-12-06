@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T20:17:19.978Z",
-    "version": "4.24.0",
+    "generatedAt": "2026-12-06T21:14:16.990Z",
+    "version": "4.23.1",
     "source": "https://tokscale.ai/u/XxJjTt6",
     "dateRange": {
       "start": "2026-01-07",
@@ -13,12 +13,12 @@
     "displayName": "Saber",
     "rank": 683,
     "rankText": "#683",
-    "updatedAt": "2026-12-06T20:17:19.978Z",
-    "submissionCount": 4012
+    "updatedAt": "2026-12-06T21:14:16.990Z",
+    "submissionCount": 4013
   },
   "summary": {
-    "totalTokens": 43010087663,
-    "totalCost": 36241.5999,
+    "totalTokens": 43042290872,
+    "totalCost": 36268.2578,
     "totalDays": 263,
     "activeDays": 263
   },
@@ -15858,17 +15858,17 @@
       "date": "2026-12-07",
       "timestampMs": null,
       "totals": {
-        "tokens": 266889017,
-        "cost": 195.8451,
+        "tokens": 299092226,
+        "cost": 222.503,
         "messages": 0
       },
       "intensity": 1,
       "tokenBreakdown": {
-        "input": 16057368,
-        "output": 994251,
-        "cacheRead": 248150808,
+        "input": 17067573,
+        "output": 1035231,
+        "cacheRead": 279256428,
         "cacheWrite": 806039,
-        "reasoning": 880551
+        "reasoning": 926955
       },
       "clients": [
         {
@@ -15876,25 +15876,25 @@
           "modelId": "",
           "models": {
             "gpt-6.2-astra": {
-              "cost": 103.25099839999997,
-              "input": 5895800,
-              "output": 72622,
-              "tokens": 82164767,
-              "messages": 269,
-              "cacheRead": 76037376,
-              "reasoning": 158969,
+              "cost": 126.88934079999996,
+              "input": 6810942,
+              "output": 87727,
+              "tokens": 105601579,
+              "messages": 321,
+              "cacheRead": 98517376,
+              "reasoning": 185534,
               "cacheWrite": 0
             }
           },
           "tokens": {
-            "input": 5895800,
-            "output": 72622,
-            "cacheRead": 76037376,
+            "input": 6810942,
+            "output": 87727,
+            "cacheRead": 98517376,
             "cacheWrite": 0,
-            "reasoning": 158969
+            "reasoning": 185534
           },
-          "cost": 103.25099839999997,
-          "messages": 269
+          "cost": 126.88934079999996,
+          "messages": 321
         },
         {
           "client": "claude",
@@ -15937,15 +15937,15 @@
               "inputIncludingCacheRead": 5340475
             },
             "gemini-4-carbon": {
-              "cost": 36.4553,
-              "input": 3527601,
-              "output": 305868,
-              "tokens": 57150194,
-              "messages": 270,
-              "cacheRead": 53035706,
-              "reasoning": 281019,
+              "cost": 39.4749,
+              "input": 3622664,
+              "output": 331743,
+              "tokens": 65916591,
+              "messages": 298,
+              "cacheRead": 61661326,
+              "reasoning": 300858,
               "cacheWrite": 0,
-              "inputIncludingCacheRead": 29056085
+              "inputIncludingCacheRead": 37776768
             },
             "gemini-4-hydrogen": {
               "cost": 0.6971,
@@ -15970,14 +15970,14 @@
             }
           },
           "tokens": {
-            "input": 10161475,
-            "output": 803321,
-            "cacheRead": 163353738,
+            "input": 10256538,
+            "output": 829196,
+            "cacheRead": 171979358,
             "cacheWrite": 0,
-            "reasoning": 721582
+            "reasoning": 741421
           },
-          "cost": 82.0273,
-          "messages": 718
+          "cost": 85.0469,
+          "messages": 746
         }
       ]
     }
