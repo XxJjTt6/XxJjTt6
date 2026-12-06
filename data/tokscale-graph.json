@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T22:21:16.808Z",
-    "version": "4.24.0",
+    "generatedAt": "2026-12-06T23:14:15.971Z",
+    "version": "4.23.1",
     "source": "https://tokscale.ai/u/XxJjTt6",
     "dateRange": {
       "start": "2026-01-07",
@@ -13,12 +13,12 @@
     "displayName": "Saber",
     "rank": 681,
     "rankText": "#681",
-    "updatedAt": "2026-12-06T22:21:16.808Z",
-    "submissionCount": 4018
+    "updatedAt": "2026-12-06T23:14:15.971Z",
+    "submissionCount": 4019
   },
   "summary": {
-    "totalTokens": 43147166871,
-    "totalCost": 36320.3277,
+    "totalTokens": 43194179321,
+    "totalCost": 36354.7949,
     "totalDays": 263,
     "activeDays": 263
   },
@@ -15428,7 +15428,7 @@
             "cacheWrite": 9630690,
             "reasoning": 0
           },
-          "cost": 185.4828406,
+          "cost": 185.48284060000003,
           "messages": 1279
         }
       ]
@@ -15858,17 +15858,17 @@
       "date": "2026-12-07",
       "timestampMs": null,
       "totals": {
-        "tokens": 403566796,
-        "cost": 274.478,
+        "tokens": 450579246,
+        "cost": 308.9452,
         "messages": 0
       },
       "intensity": 1,
       "tokenBreakdown": {
-        "input": 19217837,
-        "output": 1334513,
-        "cacheRead": 381005238,
+        "input": 20658003,
+        "output": 1401321,
+        "cacheRead": 426419705,
         "cacheWrite": 806039,
-        "reasoning": 1203169
+        "reasoning": 1294178
       },
       "clients": [
         {
@@ -15876,25 +15876,25 @@
           "modelId": "",
           "models": {
             "gpt-6.2-astra": {
-              "cost": 152.0744287999999,
-              "input": 6952140,
-              "output": 105120,
-              "tokens": 142403915,
-              "messages": 387,
-              "cacheRead": 135129856,
-              "reasoning": 216799,
+              "cost": 180.93974719999977,
+              "input": 8212138,
+              "output": 127683,
+              "tokens": 171839756,
+              "messages": 504,
+              "cacheRead": 163218688,
+              "reasoning": 281247,
               "cacheWrite": 0
             }
           },
           "tokens": {
-            "input": 6952140,
-            "output": 105120,
-            "cacheRead": 135129856,
+            "input": 8212138,
+            "output": 127683,
+            "cacheRead": 163218688,
             "cacheWrite": 0,
-            "reasoning": 216799
+            "reasoning": 281247
           },
-          "cost": 152.0744287999999,
-          "messages": 387
+          "cost": 180.93974719999977,
+          "messages": 504
         },
         {
           "client": "claude",
@@ -15937,15 +15937,15 @@
               "inputIncludingCacheRead": 5340475
             },
             "gemini-4-carbon": {
-              "cost": 51.833600000000004,
-              "input": 4190213,
-              "output": 445346,
-              "tokens": 96472420,
-              "messages": 390,
-              "cacheRead": 91443001,
-              "reasoning": 393860,
+              "cost": 57.4355,
+              "input": 4370381,
+              "output": 489591,
+              "tokens": 114049029,
+              "messages": 429,
+              "cacheRead": 108768636,
+              "reasoning": 420421,
               "cacheWrite": 0,
-              "inputIncludingCacheRead": 49534734
+              "inputIncludingCacheRead": 67040537
             },
             "gemini-4-hydrogen": {
               "cost": 0.6971,
@@ -15970,14 +15970,14 @@
             }
           },
           "tokens": {
-            "input": 12265604,
-            "output": 1111085,
-            "cacheRead": 237115688,
+            "input": 12445772,
+            "output": 1155330,
+            "cacheRead": 254441323,
             "cacheWrite": 0,
-            "reasoning": 986370
+            "reasoning": 1012931
           },
-          "cost": 111.83680000000001,
-          "messages": 984
+          "cost": 117.43870000000001,
+          "messages": 1023
         }
       ]
     }
