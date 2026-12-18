@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T15:31:49.509Z",
-    "version": "4.26.1",
+    "generatedAt": "2026-12-18T15:57:22.783Z",
+    "version": "4.25.0",
     "source": "https://tokscale.ai/u/XxJjTt6",
     "dateRange": {
       "start": "2026-01-07",
@@ -13,12 +13,12 @@
     "displayName": "Saber",
     "rank": 646,
     "rankText": "#646",
-    "updatedAt": "2026-12-18T15:31:49.509Z",
-    "submissionCount": 4817
+    "updatedAt": "2026-12-18T15:57:22.783Z",
+    "submissionCount": 4818
   },
   "summary": {
-    "totalTokens": 53321211766,
-    "totalCost": 41849.9735,
+    "totalTokens": 53366832049,
+    "totalCost": 41876.7972,
     "totalDays": 274,
     "activeDays": 274
   },
@@ -17154,7 +17154,7 @@
           "modelId": "",
           "models": {
             "claude-opus-5-5": {
-              "cost": 46.70921160000001,
+              "cost": 46.709211599999996,
               "input": 1116,
               "output": 403550,
               "tokens": 106987959,
@@ -17181,7 +17181,7 @@
             "cacheWrite": 3567074,
             "reasoning": 0
           },
-          "cost": 104.87381960000003,
+          "cost": 104.87381960000002,
           "messages": 780
         },
         {
@@ -17363,17 +17363,17 @@
       "date": "2026-12-18",
       "timestampMs": null,
       "totals": {
-        "tokens": 342466368,
-        "cost": 201.0088,
+        "tokens": 388086651,
+        "cost": 227.83249999999998,
         "messages": 0
       },
       "intensity": 1,
       "tokenBreakdown": {
-        "input": 11581024,
-        "output": 1779014,
-        "cacheRead": 325170646,
-        "cacheWrite": 3248355,
-        "reasoning": 687329
+        "input": 12310791,
+        "output": 2064377,
+        "cacheRead": 369281090,
+        "cacheWrite": 3650348,
+        "reasoning": 780045
       },
       "clients": [
         {
@@ -17406,13 +17406,13 @@
           "modelId": "",
           "models": {
             "gemini-4-neon": {
-              "cost": 74.6039,
-              "input": 9392861,
-              "output": 876497,
-              "tokens": 168293491,
-              "messages": 626,
-              "cacheRead": 157379400,
-              "reasoning": 644733,
+              "cost": 83.0001,
+              "input": 10122408,
+              "output": 967514,
+              "tokens": 192216995,
+              "messages": 713,
+              "cacheRead": 180389624,
+              "reasoning": 737449,
               "cacheWrite": 0,
               "inputIncludingCacheRead": 166772261
             },
@@ -17429,21 +17429,21 @@
             }
           },
           "tokens": {
-            "input": 10439155,
-            "output": 911293,
-            "cacheRead": 162358816,
+            "input": 11168702,
+            "output": 1002310,
+            "cacheRead": 185369040,
             "cacheWrite": 0,
-            "reasoning": 679252
+            "reasoning": 771968
           },
-          "cost": 77.0667,
-          "messages": 705
+          "cost": 85.46289999999999,
+          "messages": 792
         },
         {
           "client": "claude",
           "modelId": "",
           "models": {
             "claude-opus-5-5": {
-              "cost": 12.897675599999998,
+              "cost": 12.897675599999996,
               "input": 300,
               "output": 129218,
               "tokens": 35272305,
@@ -17453,25 +17453,25 @@
               "cacheWrite": 420969
             },
             "claude-fable-5-2": {
-              "cost": 97.97107279999997,
-              "input": 1158,
-              "output": 707454,
-              "tokens": 125663362,
-              "messages": 556,
-              "cacheRead": 122127364,
+              "cost": 116.39860480000002,
+              "input": 1378,
+              "output": 901800,
+              "tokens": 147360141,
+              "messages": 659,
+              "cacheRead": 143227584,
               "reasoning": 0,
-              "cacheWrite": 2827386
+              "cacheWrite": 3229379
             }
           },
           "tokens": {
-            "input": 1458,
-            "output": 836672,
-            "cacheRead": 156849182,
-            "cacheWrite": 3248355,
+            "input": 1678,
+            "output": 1031018,
+            "cacheRead": 177949402,
+            "cacheWrite": 3650348,
             "reasoning": 0
           },
-          "cost": 110.86874839999997,
-          "messages": 693
+          "cost": 129.2962804,
+          "messages": 796
         }
       ]
     }
