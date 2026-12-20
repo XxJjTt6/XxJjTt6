@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T21:26:05.143Z",
+    "generatedAt": "2026-12-20T21:57:16.705Z",
     "version": "4.25.0",
     "source": "https://tokscale.ai/u/XxJjTt6",
     "dateRange": {
@@ -13,12 +13,12 @@
     "displayName": "Saber",
     "rank": 587,
     "rankText": "#587",
-    "updatedAt": "2026-12-20T21:26:05.143Z",
-    "submissionCount": 4964
+    "updatedAt": "2026-12-20T21:57:16.705Z",
+    "submissionCount": 4967
   },
   "summary": {
-    "totalTokens": 62422364294,
-    "totalCost": 46064.3506,
+    "totalTokens": 62440839014,
+    "totalCost": 46070.6731,
     "totalDays": 277,
     "activeDays": 277
   },
@@ -3919,14 +3919,14 @@
               "cacheWrite": 0
             },
             "unknown": {
+              "tokens": 6854564,
               "cost": 0,
               "input": 231213,
               "output": 3116,
-              "tokens": 6854564,
-              "messages": 39,
               "cacheRead": 6616192,
+              "cacheWrite": 0,
               "reasoning": 4043,
-              "cacheWrite": 0
+              "messages": 39
             }
           },
           "tokens": {
@@ -4311,14 +4311,14 @@
               "cacheWrite": 0
             },
             "codex-auto-review": {
-              "tokens": 39478,
               "cost": 0,
               "input": 2743,
               "output": 133,
+              "tokens": 39478,
+              "messages": 3,
               "cacheRead": 36480,
-              "cacheWrite": 0,
               "reasoning": 122,
-              "messages": 3
+              "cacheWrite": 0
             }
           },
           "tokens": {
@@ -8259,6 +8259,16 @@
           "client": "codex",
           "modelId": "",
           "models": {
+            "gpt-5.5": {
+              "cost": 9.118398000000001,
+              "input": 720208,
+              "output": 39296,
+              "tokens": 9044169,
+              "messages": 82,
+              "cacheRead": 8278016,
+              "reasoning": 6649,
+              "cacheWrite": 0
+            },
             "gpt-5.6-sol": {
               "cost": 41.88819,
               "input": 2628052,
@@ -8268,16 +8278,6 @@
               "cacheRead": 37187584,
               "reasoning": 27772,
               "cacheWrite": 0
-            },
-            "gpt-5.5": {
-              "tokens": 9044169,
-              "cost": 9.118398000000001,
-              "input": 720208,
-              "output": 39296,
-              "cacheRead": 8278016,
-              "cacheWrite": 0,
-              "reasoning": 6649,
-              "messages": 82
             }
           },
           "tokens": {
@@ -8357,16 +8357,6 @@
           "client": "codex",
           "modelId": "",
           "models": {
-            "gpt-5.5": {
-              "cost": 3.6873050000000003,
-              "input": 453181,
-              "output": 17636,
-              "tokens": 2095921,
-              "messages": 24,
-              "cacheRead": 1622400,
-              "reasoning": 2704,
-              "cacheWrite": 0
-            },
             "gpt-5.6-sol": {
               "cost": 37.058197,
               "input": 2712369,
@@ -8376,6 +8366,16 @@
               "cacheRead": 29704064,
               "reasoning": 28945,
               "cacheWrite": 0
+            },
+            "gpt-5.5": {
+              "tokens": 2095921,
+              "cost": 3.6873050000000003,
+              "input": 453181,
+              "output": 17636,
+              "cacheRead": 1622400,
+              "cacheWrite": 0,
+              "reasoning": 2704,
+              "messages": 24
             }
           },
           "tokens": {
@@ -9004,14 +9004,14 @@
               "cacheWrite": 0
             },
             "gpt-5.6-luna": {
-              "tokens": 51094896,
               "cost": 1.9836053399999989,
               "input": 4377199,
               "output": 102163,
+              "tokens": 51094896,
+              "messages": 283,
               "cacheRead": 46585643,
-              "cacheWrite": 0,
               "reasoning": 29891,
-              "messages": 283
+              "cacheWrite": 0
             }
           },
           "tokens": {
@@ -9082,6 +9082,16 @@
           "client": "codex",
           "modelId": "",
           "models": {
+            "gpt-5.6-sol": {
+              "cost": 49.67002499999999,
+              "input": 1178267,
+              "output": 58654,
+              "tokens": 44432063,
+              "messages": 184,
+              "cacheRead": 43157760,
+              "reasoning": 37382,
+              "cacheWrite": 0
+            },
             "gpt-5.6-luna": {
               "cost": 0.43535515999999985,
               "input": 624571,
@@ -9091,16 +9101,6 @@
               "cacheRead": 13291008,
               "reasoning": 17111,
               "cacheWrite": 0
-            },
-            "gpt-5.6-sol": {
-              "tokens": 44432063,
-              "cost": 49.67002499999999,
-              "input": 1178267,
-              "output": 58654,
-              "cacheRead": 43157760,
-              "cacheWrite": 0,
-              "reasoning": 37382,
-              "messages": 184
             }
           },
           "tokens": {
@@ -9128,24 +9128,24 @@
               "cacheWrite": 0
             },
             "deepseek-v4-flash": {
-              "tokens": 414181,
               "cost": 0.029808251999999993,
               "input": 62493,
               "output": 7496,
+              "tokens": 414181,
+              "messages": 10,
               "cacheRead": 344192,
-              "cacheWrite": 0,
               "reasoning": 0,
-              "messages": 10
+              "cacheWrite": 0
             },
             "deepseek-v4-flash-vision-exp": {
-              "tokens": 521989,
               "cost": 0.061696524,
               "input": 153145,
               "output": 11340,
+              "tokens": 521989,
+              "messages": 12,
               "cacheRead": 357504,
-              "cacheWrite": 0,
               "reasoning": 0,
-              "messages": 12
+              "cacheWrite": 0
             }
           },
           "tokens": {
@@ -9493,14 +9493,14 @@
               "cacheWrite": 0
             },
             "gpt-5.6-luna": {
-              "tokens": 75234,
               "cost": 0.0069896,
               "input": 25896,
               "output": 317,
+              "tokens": 75234,
+              "messages": 3,
               "cacheRead": 48640,
-              "cacheWrite": 0,
               "reasoning": 381,
-              "messages": 3
+              "cacheWrite": 0
             }
           },
           "tokens": {
@@ -11866,31 +11866,6 @@
       },
       "clients": [
         {
-          "client": "claude",
-          "modelId": "",
-          "models": {
-            "claude-opus-5-5": {
-              "cost": 9.433665799999998,
-              "input": 100,
-              "output": 2115,
-              "tokens": 24527637,
-              "messages": 50,
-              "cacheRead": 23950309,
-              "reasoning": 0,
-              "cacheWrite": 575113
-            }
-          },
-          "tokens": {
-            "input": 100,
-            "output": 2115,
-            "cacheRead": 23950309,
-            "cacheWrite": 575113,
-            "reasoning": 0
-          },
-          "cost": 9.433665799999998,
-          "messages": 50
-        },
-        {
           "client": "codex",
           "modelId": "",
           "models": {
@@ -11914,6 +11889,31 @@
           },
           "cost": 20.656934000000003,
           "messages": 156
+        },
+        {
+          "client": "claude",
+          "modelId": "",
+          "models": {
+            "claude-opus-5-5": {
+              "cost": 9.433665799999998,
+              "input": 100,
+              "output": 2115,
+              "tokens": 24527637,
+              "messages": 50,
+              "cacheRead": 23950309,
+              "reasoning": 0,
+              "cacheWrite": 575113
+            }
+          },
+          "tokens": {
+            "input": 100,
+            "output": 2115,
+            "cacheRead": 23950309,
+            "cacheWrite": 575113,
+            "reasoning": 0
+          },
+          "cost": 9.433665799999998,
+          "messages": 50
         }
       ]
     },
@@ -12340,31 +12340,6 @@
       },
       "clients": [
         {
-          "client": "claude",
-          "modelId": "",
-          "models": {
-            "claude-opus-5-5": {
-              "cost": 110.39292260000003,
-              "input": 982,
-              "output": 643854,
-              "tokens": 265179639,
-              "messages": 490,
-              "cacheRead": 255595863,
-              "reasoning": 0,
-              "cacheWrite": 8938940
-            }
-          },
-          "tokens": {
-            "input": 982,
-            "output": 643854,
-            "cacheRead": 255595863,
-            "cacheWrite": 8938940,
-            "reasoning": 0
-          },
-          "cost": 110.39292260000003,
-          "messages": 490
-        },
-        {
           "client": "codex",
           "modelId": "",
           "models": {
@@ -12388,6 +12363,31 @@
           },
           "cost": 0.4653964,
           "messages": 27
+        },
+        {
+          "client": "claude",
+          "modelId": "",
+          "models": {
+            "claude-opus-5-5": {
+              "cost": 110.39292260000003,
+              "input": 982,
+              "output": 643854,
+              "tokens": 265179639,
+              "messages": 490,
+              "cacheRead": 255595863,
+              "reasoning": 0,
+              "cacheWrite": 8938940
+            }
+          },
+          "tokens": {
+            "input": 982,
+            "output": 643854,
+            "cacheRead": 255595863,
+            "cacheWrite": 8938940,
+            "reasoning": 0
+          },
+          "cost": 110.39292260000003,
+          "messages": 490
         }
       ]
     },
@@ -13451,31 +13451,6 @@
       },
       "clients": [
         {
-          "client": "codex",
-          "modelId": "",
-          "models": {
-            "gpt-6.1-sol": {
-              "cost": 2.1676927999999998,
-              "input": 379929,
-              "output": 10066,
-              "tokens": 11287604,
-              "messages": 71,
-              "cacheRead": 10875648,
-              "reasoning": 21961,
-              "cacheWrite": 0
-            }
-          },
-          "tokens": {
-            "input": 379929,
-            "output": 10066,
-            "cacheRead": 10875648,
-            "cacheWrite": 0,
-            "reasoning": 21961
-          },
-          "cost": 2.1676927999999998,
-          "messages": 71
-        },
-        {
           "client": "claude",
           "modelId": "",
           "models": {
@@ -13509,6 +13484,31 @@
           },
           "cost": 130.5415106,
           "messages": 300
+        },
+        {
+          "client": "codex",
+          "modelId": "",
+          "models": {
+            "gpt-6.1-sol": {
+              "cost": 2.1676927999999998,
+              "input": 379929,
+              "output": 10066,
+              "tokens": 11287604,
+              "messages": 71,
+              "cacheRead": 10875648,
+              "reasoning": 21961,
+              "cacheWrite": 0
+            }
+          },
+          "tokens": {
+            "input": 379929,
+            "output": 10066,
+            "cacheRead": 10875648,
+            "cacheWrite": 0,
+            "reasoning": 21961
+          },
+          "cost": 2.1676927999999998,
+          "messages": 71
         }
       ]
     },
@@ -13529,31 +13529,6 @@
         "reasoning": 40022
       },
       "clients": [
-        {
-          "client": "claude",
-          "modelId": "",
-          "models": {
-            "claude-fable-5-2": {
-              "cost": 139.64741919999994,
-              "input": 766,
-              "output": 816276,
-              "tokens": 187712310,
-              "messages": 334,
-              "cacheRead": 182489496,
-              "reasoning": 0,
-              "cacheWrite": 4405772
-            }
-          },
-          "tokens": {
-            "input": 766,
-            "output": 816276,
-            "cacheRead": 182489496,
-            "cacheWrite": 4405772,
-            "reasoning": 0
-          },
-          "cost": 139.64741919999994,
-          "messages": 334
-        },
         {
           "client": "codex",
           "modelId": "",
@@ -13578,6 +13553,31 @@
           },
           "cost": 3.0158531999999996,
           "messages": 89
+        },
+        {
+          "client": "claude",
+          "modelId": "",
+          "models": {
+            "claude-fable-5-2": {
+              "cost": 139.64741919999994,
+              "input": 766,
+              "output": 816276,
+              "tokens": 187712310,
+              "messages": 334,
+              "cacheRead": 182489496,
+              "reasoning": 0,
+              "cacheWrite": 4405772
+            }
+          },
+          "tokens": {
+            "input": 766,
+            "output": 816276,
+            "cacheRead": 182489496,
+            "cacheWrite": 4405772,
+            "reasoning": 0
+          },
+          "cost": 139.64741919999994,
+          "messages": 334
         }
       ]
     },
@@ -13602,16 +13602,6 @@
           "client": "codex",
           "modelId": "",
           "models": {
-            "gpt-6-astra": {
-              "cost": 48.41984599999999,
-              "input": 1772032,
-              "output": 57569,
-              "tokens": 24064776,
-              "messages": 85,
-              "cacheRead": 22189272,
-              "reasoning": 45903,
-              "cacheWrite": 0
-            },
             "gpt-6.1-sol": {
               "cost": 13.514064599999996,
               "input": 2637463,
@@ -13621,6 +13611,16 @@
               "cacheRead": 55547686,
               "reasoning": 77955,
               "cacheWrite": 0
+            },
+            "gpt-6-astra": {
+              "tokens": 24064776,
+              "cost": 48.41984599999999,
+              "input": 1772032,
+              "output": 57569,
+              "cacheRead": 22189272,
+              "cacheWrite": 0,
+              "reasoning": 45903,
+              "messages": 85
             }
           },
           "tokens": {
@@ -14922,16 +14922,6 @@
           "client": "codex",
           "modelId": "",
           "models": {
-            "gpt-6.1-sol": {
-              "cost": 0.0751952,
-              "input": 36397,
-              "output": 51,
-              "tokens": 40312,
-              "messages": 1,
-              "cacheRead": 3712,
-              "reasoning": 152,
-              "cacheWrite": 0
-            },
             "gpt-6.2-sol": {
               "cost": 0.5071891999999999,
               "input": 188221,
@@ -14942,15 +14932,25 @@
               "reasoning": 860,
               "cacheWrite": 0
             },
+            "gpt-6.1-sol": {
+              "tokens": 40312,
+              "cost": 0.0751952,
+              "input": 36397,
+              "output": 51,
+              "cacheRead": 3712,
+              "cacheWrite": 0,
+              "reasoning": 152,
+              "messages": 1
+            },
             "gpt-6.2-astra": {
+              "tokens": 430648758,
               "cost": 458.10528959999954,
               "input": 26622049,
               "output": 429647,
-              "tokens": 430648758,
-              "messages": 1737,
               "cacheRead": 403396224,
+              "cacheWrite": 0,
               "reasoning": 200838,
-              "cacheWrite": 0
+              "messages": 1737
             }
           },
           "tokens": {
@@ -15490,7 +15490,7 @@
             "cacheWrite": 9630690,
             "reasoning": 0
           },
-          "cost": 185.48284060000003,
+          "cost": 185.4828406,
           "messages": 1279
         }
       ]
@@ -17772,17 +17772,17 @@
       "date": "2026-12-21",
       "timestampMs": null,
       "totals": {
-        "tokens": 547707668,
-        "cost": 227.043,
+        "tokens": 566182388,
+        "cost": 233.3655,
         "messages": 0
       },
       "intensity": 1,
       "tokenBreakdown": {
-        "input": 5344929,
-        "output": 963765,
-        "cacheRead": 540561575,
+        "input": 5752286,
+        "output": 1039109,
+        "cacheRead": 558467975,
         "cacheWrite": 211568,
-        "reasoning": 625831
+        "reasoning": 711450
       },
       "clients": [
         {
@@ -17815,15 +17815,15 @@
           "modelId": "",
           "models": {
             "gemini-4-neon": {
-              "cost": 51.7143,
-              "input": 2786445,
-              "output": 507897,
-              "tokens": 194100835,
-              "messages": 613,
-              "cacheRead": 190327335,
-              "reasoning": 479158,
+              "cost": 58.0368,
+              "input": 3193802,
+              "output": 583241,
+              "tokens": 212575555,
+              "messages": 681,
+              "cacheRead": 208233735,
+              "reasoning": 564777,
               "cacheWrite": 0,
-              "inputIncludingCacheRead": 92866785
+              "inputIncludingCacheRead": 111180542
             },
             "gemini-4-hydrogen-tiered-high": {
               "cost": 0.6889,
@@ -17838,14 +17838,14 @@
             }
           },
           "tokens": {
-            "input": 3037943,
-            "output": 519890,
-            "cacheRead": 192665900,
+            "input": 3445300,
+            "output": 595234,
+            "cacheRead": 210572300,
             "cacheWrite": 0,
-            "reasoning": 485327
+            "reasoning": 570946
           },
-          "cost": 52.4032,
-          "messages": 646
+          "cost": 58.7257,
+          "messages": 714
         },
         {
           "client": "codex",
